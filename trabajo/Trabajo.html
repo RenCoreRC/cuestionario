@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+</head>
+
+<body>
+    <form action="c:\Users\braia\Desktop\Trabajo (2)\index.html">
+        <h2>Alta de equipo</h2>
+
+        <label for="nequipo">Nombre del equipo:</label><br>
+        <input type="text" id="nequipo" name="nequipo"required><br>
+
+        <label for="nseries">Numero de serie:</label><br>
+        <input type="text" id="nseries" name="nseries"required><br>
+
+        <h2>Tipo de el equipo</h2>
+
+        <input type="radio" id="pc" name="Tipo" value="pc"required>
+        <label for="pc">Pc</label><br>
+
+        <input type="radio" id="laptop" name="Tipo" value="laptop"required>
+        <label for="laptop">Laptop</label><br>
+
+        <input type="radio" id="proyector" name="Tipo" value="proyector"required>
+        <label for="proyector">Proyector</label><br>
+
+        <input type="radio" id="microbit" name="Tipo" value="microbit"required>
+        <label for="microbit">Microbit</label><br>
+
+        <h2>Fecha de la Adquisicion</h2>
+
+        <label for="fecha">Fecha:</label>
+        <input type="date" id="fecha" name="datemax" max="2026-04-29"required>
+
+        <h2>Estado de equipo</h2>
+
+        <select name="frutas" id="opciones">
+            <option value="Funcional">Funcional</option>
+            <option value="Reparacion" selected>Reparacion</option>
+            <option value="FueraDS">Fuera de servicio</option><br><br>
+        </select>
+        <input type="submit" value="Enviar">
+
+
+    </form>
+</body>
+
+</html>
